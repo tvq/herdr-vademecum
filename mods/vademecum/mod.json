@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Vademecum",
+  "focusable": true,
+  "palette": [
+    { "title": "Vademecum: open in a pane beside", "command": "pane.split", "args": { "direction": "right", "mod": "vademecum" }, "words": "spec project map scenarios projekt mapa scenariusze" }
+  ]
+}
